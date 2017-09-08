@@ -16,4 +16,4 @@ Resources necessary to build it yourself
 
 ## FAQ
 
-We collect questions that pop up regularly on the [faq] page
+We collect questions that pop up regularly on the [FAQ](https://github.com/TakTraum/cmdr/wiki/FAQ) page
